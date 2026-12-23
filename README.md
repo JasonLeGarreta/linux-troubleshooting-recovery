@@ -36,7 +36,7 @@ causes, restoring services, and verifying system recovery.
 |---|---|
 | [01 - Boot and Filesystem Recovery](incidents/01-root-filesystem-recovery.md) | Complete |
 | [02 - Storage Recovery](incidents/02-storage-recovery.md) | Complete |
-| 03 - Service Failure | Pending |
+| [03 - Service Failure Recovery](incidents/03-service-failure-recovery.md) | Complete |
 | 04 - Network Failure | Pending |
 | 05 - Security and Access | Pending |
 | 06 - Resource Utilization | Pending |
