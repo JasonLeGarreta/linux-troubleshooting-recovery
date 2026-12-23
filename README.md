@@ -34,7 +34,7 @@ causes, restoring services, and verifying system recovery.
 
 | Incident | Status |
 |---|---|
-| 01 - Boot Failure | Pending |
+| [01 - Boot and Filesystem Recovery](incidents/01-root-filesystem-recovery.md) | Complete |
 | 02 - Storage Failure | Pending |
 | 03 - Service Failure | Pending |
 | 04 - Network Failure | Pending |
