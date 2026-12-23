@@ -1,6 +1,9 @@
 # Linux Troubleshooting and Recovery
 
-- **Status:** In Progress
+## Project Status
+
+**Complete - All six planned incidents resolved and documented.**
+
 - **Project Type:** Linux Infrastructure Troubleshooting
 - **Platform:** Rocky Linux (RHEL-compatible)
 - **Virtualization:** Oracle VirtualBox
@@ -39,7 +42,33 @@ causes, restoring services, and verifying system recovery.
 | [03 - Service Failure Recovery](incidents/03-service-failure-recovery.md) | Complete |
 | [04 - Network and SSH Recovery](incidents/04-network-ssh-recovery.md) | Complete |
 | [05 - Security and Access Troubleshooting](incidents/05-security-access-troubleshooting.md) | Complete |
-| 06 - Resource Utilization | Pending |
+| [06 - Resource and Performance Diagnostics](incidents/06-resource-performance-diagnostics.md) | Complete |
+
+## Project Outcome
+
+Successfully completed six Linux troubleshooting and recovery incidents in a Rocky Linux enterprise lab environment.
+
+This project demonstrates practical experience in:
+
+- Boot and filesystem recovery
+- LVM and persistent storage administration
+- Systemd service troubleshooting
+- Network connectivity and SSH recovery
+- Firewall and SELinux troubleshooting
+- Resource monitoring and performance diagnostics
+- Root cause analysis
+- Targeted remediation
+- Recovery verification
+- Technical incident documentation
+
+Each incident includes diagnostic findings, root cause analysis, remediation procedures, verification results, and screenshot evidence.
+
+The project includes both existing system faults and controlled lab simulations.
+
+## Additional Security Finding
+
+A potentially duplicated SSH host key was identified during network recovery. This finding requires separate investigation and remains unresolved.
+
 
 ## Author
 
