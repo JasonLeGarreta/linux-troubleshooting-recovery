@@ -1,2 +1,48 @@
-# linux-troubleshooting-recovery
-Hands-on enterprise Linux troubleshooting, incident resolution, system recovery, and root cause analysis.
+# Linux Troubleshooting and Recovery
+
+- **Status:** In Progress
+- **Project Type:** Linux Infrastructure Troubleshooting
+- **Platform:** Rocky Linux (RHEL-compatible)
+- **Virtualization:** Oracle VirtualBox
+- **Certification:** RHCSA
+
+## Project Overview
+
+A hands-on Linux troubleshooting project focused on
+diagnosing infrastructure failures, identifying root
+causes, restoring services, and verifying system recovery.
+
+## Project Objectives
+
+1. Boot Failure and Emergency Mode Recovery
+2. Storage and Filesystem Troubleshooting
+3. Systemd Service Failure Resolution
+4. Network and SSH Troubleshooting
+5. Security and Access Troubleshooting
+6. System Resource and Performance Diagnostics
+
+## Troubleshooting Methodology
+
+- Identify the reported issue.
+- Collect diagnostic evidence.
+- Determine the root cause.
+- Implement corrective actions.
+- Verify system recovery.
+- Document findings and resolutions.
+
+## Incident Status
+
+| Incident | Status |
+|---|---|
+| 01 - Boot Failure | Pending |
+| 02 - Storage Failure | Pending |
+| 03 - Service Failure | Pending |
+| 04 - Network Failure | Pending |
+| 05 - Security and Access | Pending |
+| 06 - Resource Utilization | Pending |
+
+## Author
+
+Jason LeGarreta
+
+Red Hat Certified System Administrator (RHCSA)
